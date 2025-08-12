@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html leng="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>birthday cacke </title>
+    <style>
+        body {
+            background-color: rgb(207, 102, 185);
+        }
+
+        h1 {
+            font-size: x-large;
+            font-family: fantasy;
+
+            margin-top: 50px;
+
+        }
+
+        .first {
+            height: 10px;
+            width: 200px;
+            background-color: rgb(0, 0, 0);
+            border-radius: 5px;
+            justify-content: center;
+            position: relative;
+            translate: 10px 300px;
+        }
+
+        .layer1 {
+            height: 40px;
+            width: 160px;
+            background-color: rgb(57, 29, 10);
+            border-radius: 20px;
+            position: relative;
+            transform: translateY(-300px);
+            animation-name: cacke;
+            animation-delay: 0s;
+            animation-duration: 2s;
+            animation-timing-function: cubic-bezier(0.215, 0.610, 0.355, 1);
+            animation-fill-mode: forwards;
+        }
+
+        .cream1 {
+            height: 20px;
+            width: 160px;
+            background-color: rgb(87, 50, 33);
+            border-radius: 20px;
+            position: relative;
+
+            transform: translateY(-300px);
+            animation-name: sweet;
+            animation-delay: 0.5s;
+            animation-duration: 2s;
+            animation-timing-function: ease-out;
+            animation-fill-mode: forwards;
+
+        }
+
+        .layer2 {
+            height: 40px;
+            width: 162px;
+            background-color: rgb(57, 29, 10);
+            border-radius: 20px;
+            position: relative;
+            transform: translateY(-300px);
+            animation-name: x;
+            animation-delay: 1s;
+            animation-duration: 2s;
+            animation-timing-function: ease;
+            animation-fill-mode: forwards;
+        }
+
+        .cream2 {
+            width: 100%;
+            height: 20px;
+            background: rgb(87, 50, 33);
+            border-radius: 20px 20px 0 0;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .cream2::before,
+        .cream2::after {
+            content: "";
+            position: absolute;
+            background: rgb(87, 50, 33);
+            border-radius: 50%;
+        }
+
+        .cream2::before {
+            width: 20px;
+            height: 30px;
+            left: 30px;
+            top: 10px;
+        }
+
+        .cream2::after {
+            width: 15px;
+            height: 25px;
+            left: 80px;
+            top: 10px;
+        }
+
+
+
+        .candle {
+            height: 40px;
+            width: 15px;
+            background-color: rgb(122, 178, 227);
+            border-radius: 10xp;
+            position: relative;
+            transform: translateY(-300px);
+            animation-name: y;
+            animation-delay: 1.5s;
+            animation-duration: 2s;
+            animation-timing-function: ease;
+            animation-fill-mode: forwards;
+        }
+
+        .flame {
+            height: 15px;
+            width: 12px;
+            background-color: rgb(237, 89, 36);
+            border-radius: 50%;
+            position: absolute;
+            top: -17px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation-duration: 0.2s;
+            animation-name: z;
+            animation-iteration-count: infinite;
+
+        }
+
+        @keyframes cacke {
+
+            0% {
+                transform: translateY(-300px);
+
+            }
+
+            100% {
+                transform: translateY(250px);
+
+            }
+        }
+
+
+
+        @keyframes sweet {
+            0% {
+                transform: translateY(-300px);
+
+            }
+
+            100% {
+                transform: translateY(200px);
+
+            }
+        }
+
+
+
+        @keyframes x {
+            0% {
+                transform: translateY(-300px);
+
+            }
+
+            100% {
+                transform: translateY(142px);
+
+            }
+        }
+
+        @keyframes y {
+            0% {
+                transform: translateY(-300px);
+
+            }
+
+            100% {
+                transform: translateY(63px);
+            }
+        }
+
+        @keyframes z {
+            0% {
+                transform: translateX(-50%);
+                scale(1);
+                background: orange;
+            }
+
+            50% {
+                transform: translateX(-50%);
+                scale(1.1);
+                background: gold;
+            }
+
+            100% {
+                transform: translateX(-50%);
+                scale(1);
+                background: orange;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <h1>happy birthday <br>lovie</h1>
+        <div class="first"></div>
+        <div class="layer1"></div>
+        <div class="cream1"></div>
+        <div class="layer2">
+            <div class="cream2">
+            </div>
+        </div>
+        <div class="candle">
+            <dive class="flame"></dive>
+        </div>
+
+    </center>
+</body>
+
+</html>
